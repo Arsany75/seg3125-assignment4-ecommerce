@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" role="img" aria-labelledby="t d">
+<title id="t">NOCTURNE TAILORED COAT</title><desc id="d">Editorial illustration of the nocturne tailored coat garment.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8f7f3"/>
+    <stop offset="1" stop-color="#e8eceb"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0e1a24" flood-opacity=".18"/>
+  </filter>
+  <linearGradient id="fabric" x1="0" y1="0" x2=".8" y2="1">
+    <stop offset="0" stop-color="#151b20"/>
+    <stop offset="1" stop-color="#b99455"/>
+  </linearGradient>
+</defs>
+<rect width="640" height="760" rx="36" fill="url(#bg)"/>
+<circle cx="529" cy="107" r="82" fill="#c9c4bb" opacity=".13"/>
+<circle cx="108" cy="642" r="100" fill="#b99455" opacity=".38"/>
+<path d="M44 84h112M44 103h73" stroke="#0e1a24" stroke-width="4" opacity=".16"/>
+<g filter="url(#shadow)" stroke="#0e1a24" stroke-opacity=".12" stroke-width="3">
+          <path fill="url(#fabric)" d="M215 205 300 161l85 44 74 33-43 105-38-18 25 324H197l25-324-38 18-43-105z"/>
+          <path fill="#b99455" d="m300 161-46 53 34 87 12-29 12 29 34-87z" opacity=".9"/>
+          <path fill="none" stroke="#c9c4bb" stroke-width="5" d="M300 272v360"/>
+          <path fill="none" stroke="#b99455" stroke-width="6" d="M228 445h60M312 445h60" opacity=".55"/>
+          <g fill="#c9c4bb"><circle cx="282" cy="342" r="6"/><circle cx="318" cy="342" r="6"/><circle cx="282" cy="401" r="6"/><circle cx="318" cy="401" r="6"/></g>
+        </g>
+<text x="42" y="704" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0e1a24" letter-spacing="3">ARSANIO / 01</text>
+<text x="42" y="730" font-family="Arial, sans-serif" font-size="12" fill="#657386" letter-spacing="1.4">MODERN ESSENTIALS</text>
+</svg>
